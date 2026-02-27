@@ -96,7 +96,7 @@ export default function DashboardPage() {
               <AlertTriangle size={12} /> {error}
             </span>
           )}
-          <span className="text-slate-500 text-xs flex items-center gap-1">
+          <span className="text-slate-500 text-xs flex items-center gap-1" suppressHydrationWarning>
             <Clock size={11} /> {lastRefresh.toLocaleTimeString()}
           </span>
           <button
